@@ -13,6 +13,9 @@ void pop(){
 int peek(){
     return STACK[-1];
 }
+int length(){
+    return STACK.size();
+}
 
 int main(){
     push(69);
@@ -29,5 +32,7 @@ int main(){
         cout << "\t" << element << "";
     }
     cout << "]" << endl;
+    cout << "The length of the given Stack is: " << length() << endl;
+    
     return 0;
 }
